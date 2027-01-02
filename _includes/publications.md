@@ -1,402 +1,47 @@
-<h2 id="publications" class="section-heading">Selected Publications</h2>
-
-<div class="publications">
-<ol class="bibliography">
-
-
-<li class="pub-highlight">
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/mental_models_main_diagram.png" class="teaser img-fluid z-depth-1" alt="Mental-Models for Multi-Agent Systems method overview">
-    <abbr class="badge badge-keep-case">NeurIPS 2026</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2610.12453">Mental-Models for Multi-Agent Systems</a></div>
-    <div class="author"><strong>Hanan Gani</strong>, Lulu Shao, Manmohan Chandraker</div>
-    <div class="periodical"><em>Advances in Neural Information Processing Systems (NeurIPS) 2026</em></div>
-    <div class="links">
-      <a href="https://arxiv.org/pdf/2610.12453" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://hananshafi.github.io/Mental-Models/" class="btn btn-sm z-depth-0" role="button" target="_blank">Project page</a>
-      <a href="https://github.com/hananshafi/Mental-Models" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-
-<li class="pub-highlight">
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/robotales_teaser.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">ECCV 2026</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2607.06018">RoboTALES: Learning Reasoning-Guided Robot Policies via Task-Aligned Simulated Futures</a></div>
-    <div class="author"><strong>Hanan Gani</strong>, Tejal Kulkarni, Madhoolika Chodavarapu, Nicklas Hansen, Manmohan Chandraker</div>
-    <div class="periodical"><em>European Conference on Computer Vision (ECCV) 2026</em></div>
-    <div class="links">
-      <a href="https://arxiv.org/pdf/2607.06018" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://hananshafi.github.io/RoboTALES/" class="btn btn-sm z-depth-0" role="button" target="_blank">Project page</a>
-      <a href="https://github.com/hananshafi/RoboTALES" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/videomolmo_main_diagram.jpg" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">ACL Findings 2026</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2506.05336">VideoMolmo: Spatio-Temporal Grounding meets Pointing</a></div>
-    <div class="author">Ghazi Shazan Ahmad*, Ahmed Heakl*, <strong>Hanan Gani</strong>, Abdelrahman Shaker, Zhiqiang Shen, Ranjay Krishna, Fahad Shahbaz Khan, Salman Khan</div>
-    <div class="periodical"><em>Findings of the Association for Computational Linguistics: ACL 2026</em></div>
-    <div class="links">
-      <a href="http://arxiv.org/pdf/2506.05336" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://mbzuai-oryx.github.io/VideoMolmo/" class="btn btn-sm z-depth-0" role="button" target="_blank">Project page</a>
-      <a href="https://github.com/mbzuai-oryx/VideoMolmo" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/agentx_diagram.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">ICLR 2026</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2505.24876">Agent-X: Evaluating Deep Multimodal Reasoning in Vision-Centric Agentic Tasks</a></div>
-    <div class="author">Tajamul Ashraf*, Amal Saqib*, <strong>Hanan Gani</strong>, Muhra AlMahri, Yuhao Li, Noor Ahsan, Umair Nawaz, Jean Lahoud, Hisham Cholakkal, Mubarak Shah, Philip Torr, Fahad Shahbaz Khan, Rao Muhammad Anwer, Salman Khan</div>
-    <div class="periodical"><em>International Conference on Learning Representations (ICLR) 2026</em></div>
-    <div class="links">
-      <a href="http://arxiv.org/pdf/2505.24876" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://huggingface.co/datasets/Tajamul21/Agent-X" class="btn btn-sm z-depth-0" role="button" target="_blank">Dataset</a>
-      <a href="https://github.com/mbzuai-oryx/Agent-X" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/aurelia_logo.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">ICCV 2025</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2503.23219">Aurelia: Test-time Reasoning Distillation in Audio-Visual LLMs</a></div>
-    <div class="author">Sanjoy Chowdhury*, <strong>Hanan Gani*</strong>, Nishit Anand, Sayan Nag, Ruohan Gao, Mohamed Elhoseiny, Salman Khan and Dinesh Manocha</div>
-    <div class="periodical"><em>IEEE/CVF International Conference on Computer Vision (ICCV) 2025</em></div>
-    <div class="links">
-      <a href="https://arxiv.org/pdf/2503.23219" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-<!--       <a href="https://mbzuai-oryx.github.io/VideoGLaMM/" class="btn btn-sm z-depth-0" role="button" target="_blank">Project page</a> -->
-      <a href="https://github.com/schowdhury671/aurelia" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/logo-videoglamm.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">CVPR 2025</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="http://arxiv.org/abs/2411.04923">VideoGLaMM: A Large Multimodal Model for Pixel-Level Visual Grounding in Videos</a></div>
-    <div class="author">Shehan Munasinghe*, <strong>Hanan Gani*</strong>, Wenqi Zhu, Jiale Cao, Eric Xing, Fahad Khan and Salman Khan</div>
-    <div class="periodical"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2025</em></div>
-    <div class="links">
-      <a href="http://arxiv.org/abs/2411.04923" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://mbzuai-oryx.github.io/VideoGLaMM/" class="btn btn-sm z-depth-0" role="button" target="_blank">Project page</a>
-      <a href="https://github.com/mbzuai-oryx/VideoGLaMM" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/Main_VANE-Bench-Flow_v7.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">NAACL 2025</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2402.17725">VANE-Bench: Video Anomaly Evaluation Benchmark for Conversational LMMs</a></div>
-    <div class="author"><strong>Hanan Gani*</strong>, Rohit Bhardwaj*, Muzammal Naseer, Fahad Khan and Salman Khan</div>
-    <div class="periodical"><em>Findings of the Association for Computational Linguistics (NAACL) 2025</em></div>
-    <div class="links">
-      <a href="https://arxiv.org/abs/2406.10326" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-            <a href="https://hananshafi.github.io/vane-benchmark/" class="btn btn-sm z-depth-0" role="button" target="_blank">Project page</a>
-      <a href="https://github.com/rohit901/VANE-Bench" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/agriclip_coling.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">COLING 2025</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2410.01407">AgriCLIP: Adapting CLIP for Agriculture and Livestock via Domain-Specialized Cross-Model Alignment</a></div>
-    <div class="author">Umair Nawaz, Muhammad Awais, <strong>Hanan Gani</strong>, Muzammal Naseer, Fahad Khan, Salman Khan, Rao Muhammad Anwer</div>
-    <div class="periodical"><em>International Conference on Computational Linguistics (COLING) 2025</em></div>
-    <div class="links">
-      <a href="https://arxiv.org/abs/2410.01407" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://github.com/umair1221/AgriCLIP/tree/main" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/method_ttl.jpg" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">WACV</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2407.15913">Test-Time Low Rank Adaptation via Confidence Maximization for Zero-Shot Generalization of Vision-Language Models</a></div>
-    <div class="author">Raza Imam, <strong>Hanan Gani</strong>, Muhammad Huzaifa and Karthik Nandakumar</div>
-    <div class="periodical"><em>IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2025</em></div>
-    <div class="links">
-      <a href="https://arxiv.org/abs/2407.15913" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://github.com/Razaimam45/TTL-Test-Time-Low-Rank-Adaptation" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-      <strong><i>Poster Presentation</i></strong>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/3dmsr_main_diagram.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">MICCAI</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2402.17725">MedContext: Learning Contextual Cues for Efficient Volumetric Medical Segmentation</a></div>
-    <div class="author"><strong>Hanan Gani</strong>, Muzammal Naseer, Fahad Khan and Salman Khan</div>
-    <div class="periodical"><em>27th International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI) 2024</em></div>
-    <div class="links">
-      <a href="https://arxiv.org/pdf/2402.17725" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://github.com/hananshafi/medcontext" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-      <strong><i>Poster Presentation</i></strong>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/iclr_main_figure_arxiv.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">ICLR</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2310.10640">LLM Blueprint: Enabling Text-to-Image Generation with Complex and Detailed Prompts </a></div>
-    <div class="author"><strong>Hanan Gani</strong>, Shariq Farooq Bhat, Muzammal Naseer, Salman Khan, Peter Wonka</div>
-    <div class="periodical"><em>12th International Conference on Learning Representations (ICLR) 2024</em></div>
-    <div class="links">
-      <a href="https://arxiv.org/abs/2310.10640" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://github.com/hananshafi/llmblueprint/tree/main" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-      <a href="https://hananshafi.github.io/llm-blueprint/" class="btn btn-sm z-depth-0" role="button" target="_blank">Project Page</a>
-      <a href="https://iclr.cc/media/PosterPDFs/ICLR%202024/17895.png?t=1712475019.5436091" class="btn btn-sm z-depth-0" role="button" target="_blank">Poster</a>
-      <a href="https://iclr.cc/media/iclr-2024/Slides/17895_UdDSF8r.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank">Slides & Video</a>
-      <strong><i>Poster Presentation</i></strong>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/conceptDiagram.jpg" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">NeurIPS</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2311.01459">Align your Prompts: Test-time Prompting with Distribution Alignment for Zero-shot Generalization</a></div>
-    <div class="author">Jameel Hassan *, <strong>Hanan Gani *</strong>, Noor Hussein, Uzair Khattak, Muzammal Naseer, Fahad Khan, Salman Khan</div>
-    <div class="periodical"><em>37th Advances in Neural Information Processing Systems (NeurIPS), 2023</em></div>
-    <div class="links">
-      <a href="https://arxiv.org/abs/2311.01459" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://github.com/jameelhassan/PromptAlign" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-      <a href="https://jameelhassan.github.io/promptalign/" class="btn btn-sm z-depth-0" role="button" target="_blank">Project Page</a>
-      <a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202023/72406.png?t=1701518650.4223518" class="btn btn-sm z-depth-0" role="button" target="_blank">Poster</a>
-      <a href="https://neurips.cc/virtual/2023/poster/72406" class="btn btn-sm z-depth-0" role="button" target="_blank">Slides & Video</a>
-      <strong><i>Poster Presentation</i></strong>
-    </div>
-  </div>
-</div>
-</li>
-
-<br>
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/final_main_figure (1).png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">BMVC</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2210.07240">How to Train Vision Transformer on Small-scale Datasets?</a></div>
-    <div class="author"><strong>Hanan Gani</strong>, Muzammal Naseer, Mohammad Yaqub</div>
-    <div class="periodical"><em>33rd British Machine Vision Conference 2022, (BMVC), London, UK.</em></div>
-    <div class="links">
-      <a href="https://bmvc2022.mpi-inf.mpg.de/0731.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://github.com/hananshafi/vits-for-small-scale-datasets" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-      <a href="https://bmvc2022.mpi-inf.mpg.de/731/" class="btn btn-sm z-depth-0" role="button" target="_blank">Project Page</a>
-      <a href="https://bmvc2022.mpi-inf.mpg.de/0731_poster.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank">Poster</a>
-      <a href="https://bmvc2022.mpi-inf.mpg.de/0731_video.mp4" class="btn btn-sm z-depth-0" role="button" target="_blank">Video slides</a>
-      <strong><i>Poster Presentation</i></strong>
-    </div>
-  </div>
-</div>
-</li>
-
-
-<br>
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/main_diagram_final.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">IEEE ICIP</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title"><a href="https://arxiv.org/abs/2402.08070">Multi-Attribute Vision Transformers are Efficient and Robust Learners</a></div>
-    <div class="author"><strong>Hanan Gani</strong>, Nada Saadi, Noor Hussein and Karthik Nandakumar</div>
-    <div class="periodical"><em>IEEE ICIP 2024</em></div>
-    <div class="links">
-      <a href="https://arxiv.org/abs/2402.08070.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-      <a href="https://github.com/hananshafi/MTL-ViT" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-      <strong><i>Poster Presentation</i></strong>
-    </div>
-  </div>
-</div>
-</li>
-  
-<br>
- 
-  
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr">
-    <img src="assets/img/disguised_1.jpg" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">ICSIP / ICRCV</abbr>
-  </div>
-
-  <div class="col-sm-9">
-    <div class="title">
-      <a href="https://arxiv.org/abs/1809.02875">A Supervised Learning Methodology for Real-Time Disguised Face Recognition in the Wild</a><br>
-      <a href="https://ieeexplore.ieee.org/abstract/document/8600440">Disguised Facial Recognition Using Neural Networks</a>
-    </div>
-    <div class="author">Saumya Kumaar, Abhinandan Dogra, Abrar Majeedi, <strong>Hanan Gani</strong>, Ravi M. Vishwanath and S N Omkar</div>
-    <div class="periodical"><em>IEEE ICSIP and ACM ICRCV 2018</em></div>
-    <div class="links">
-      <a href="https://ieeexplore.ieee.org/abstract/document/8600440" class="btn btn-sm z-depth-0" role="button" target="_blank">ICSIP Paper</a>
-      <a href="https://arxiv.org/pdf/1809.02875.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank">ICRCV Paper</a>
-      <a href="https://github.com/hananshafi/disguised-facial-recog" class="btn btn-sm z-depth-0" role="button" target="_blank">Code</a>
-    </div>
-  </div>
-</div>
-</li>
-  
-<br>
- 
-<br>
-  
-</ol>
-</div>
-
-
-
-<br>
-
-<h2 id="patents" class="section-heading">Patents</h2>
-
-<div class="publications">
-  <ol class="bibliography">
-    <li>
-      <div class="pub-row">
-        <div class="col-sm-3 abbr">
-          <img src="assets/img/patent_vit_small_datasets.png" class="teaser img-fluid z-depth-1" alt="Patent drawing: student-teacher ViT training with dynamic position embeddings">
-          <abbr class="badge">US-Patent</abbr>
-        </div>
-        <div class="col-sm-9">
-          <div class="title">
-            <a href="https://patents.google.com/patent/US20240212330A1/en">System and method of training vision transformer on small-scale datasets</a>
-          </div>
-          <div class="author"><strong>Hanan Gani</strong>, Muzammal Naseer and Mohammad Yaqub</div>
-          <div class="periodical"><em>US Patent, 2024</em></div>
-          <div class="links">
-            <a href="https://patents.google.com/patent/US20240212330A1/en" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
-          </div>
-        </div>
+{%- comment -%} Papers live in _data/publications.yml; edit that file, not this one. {%- endcomment -%}
+<section id="publications" class="section-card">
+  <h2 class="section-heading">Selected Publications</h2>
+  <p class="section-note">* equal contribution</p>
+  <ol class="pub-list">
+    {% for pub in site.data.publications %}{% if pub.selected %}
+    <li class="pub-row">
+      <a class="pub-thumb" href="{{ pub.url }}" tabindex="-1"><img src="{{ pub.image }}" alt="{{ pub.image_alt }}" loading="lazy" width="660" height="412"></a>
+      <div>
+        <h3 class="pub-title"><a href="{{ pub.url }}">{{ pub.title }}</a></h3>
+        <p class="pub-authors">{{ pub.authors }}</p>
+        <p class="pub-summary">{{ pub.summary }}</p>
+        <p class="pub-links"><span class="pub-venue">{{ pub.venue }}</span>{% for link in pub.links %}<a href="{{ link.url }}">{{ link.name }}</a>{% endfor %}</p>
       </div>
     </li>
+    {% endif %}{% endfor %}
   </ol>
-</div>
+</section>
 
+<section id="all-publications" class="section-card">
+  <h2 class="section-heading">All Publications</h2>
+  {% assign years = site.data.publications | group_by: "year" %}
+  {% for group in years %}
+  <div class="pub-year">
+    <h3>{{ group.name }}</h3>
+    <ol class="pub-compact">
+      {% for pub in group.items %}
+      <li>
+        <p class="pub-title"><a href="{{ pub.url }}">{{ pub.title }}</a>{% if pub.title_2 %}<br><a href="{{ pub.url_2 }}">{{ pub.title_2 }}</a>{% endif %}</p>
+        <p class="pub-authors">{{ pub.authors }}</p>
+        <p class="pub-links"><span class="pub-venue">{{ pub.venue }}</span>{% for link in pub.links %}<a href="{{ link.url }}">{{ link.name }}</a>{% endfor %}</p>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+  {% endfor %}
+  <div class="pub-year" id="patents">
+    <h3>Patent</h3>
+    <ol class="pub-compact">
+      <li>
+        <p class="pub-title"><a href="https://patents.google.com/patent/US12417620B2/en">System and Method of Training Vision Transformer on Small-Scale Datasets</a></p>
+        <p class="pub-authors"><strong>Hanan Gani</strong>, Muzammal Naseer, Mohammad Yaqub</p>
+        <p class="pub-links"><span class="pub-venue">US 12,417,620 B2, granted 2025</span></p>
+      </li>
+    </ol>
+  </div>
+</section>

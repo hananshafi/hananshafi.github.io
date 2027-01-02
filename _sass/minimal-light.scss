@@ -225,126 +225,51 @@ h2[id] {
   line-height: 1.72;
 }
 
-.eyebrow,
-.hero-actions,
-.btn-primary,
-.btn-secondary {
-  display: none;
-}
-
-.pillar-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 1.8rem;
-}
-
-.pillar-item {
-  padding: 0.85rem 0 1rem;
-  border-top: 1px solid var(--edge);
-}
-
-.pillar-item h3 {
-  margin-bottom: 0.3rem;
-  font-size: 0.98rem;
-}
-
-.pillar-item p {
+.exp-list {
   margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.exp-list li {
+  display: grid;
+  grid-template-columns: 116px 56px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+  padding: 0.4rem 0;
   color: var(--muted);
   font-size: 0.92rem;
-  line-height: 1.55;
 }
 
-.trajectory-grid {
-  display: block;
-  border-bottom: 1px solid var(--edge);
-}
-
-.trajectory-item {
-  display: grid;
-  grid-template-columns: 106px 18px 112px minmax(0, 1fr);
-  gap: 0.8rem;
-  align-items: center;
-  padding: 0.95rem 0;
-  border-top: 1px solid var(--edge);
-}
-
-.trajectory-year {
-  color: var(--muted);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.74rem;
-  text-align: right;
-}
-
-.trajectory-marker {
-  position: relative;
-  align-self: stretch;
-  min-height: 48px;
-  margin: -0.95rem 0;
-}
-
-.trajectory-marker::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 1px;
-  background: var(--edge);
-}
-
-.trajectory-marker::after {
-  content: '';
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 9px;
-  height: 9px;
-  border: 2px solid var(--accent);
-  border-radius: 50%;
-  background: var(--bg);
-  transform: translate(-50%, -50%);
-}
-
-.trajectory-item:first-child .trajectory-marker::before {
-  top: 50%;
-}
-
-.trajectory-item:last-child .trajectory-marker::before {
-  bottom: 50%;
-}
-
-.trajectory-item img {
-  width: 48px;
-  height: 38px;
-  justify-self: center;
+.exp-list img {
+  width: 56px;
+  height: 26px;
+  padding: 2px;
   object-fit: contain;
+  border-radius: 3px;
+  background: #ffffff;
 }
 
-.trajectory-item img.trajectory-logo-wide {
-  width: 108px;
-  height: 46px;
+.exp-year {
+  font-size: 0.84rem;
 }
 
-.trajectory-item img.trajectory-logo-ucsd {
-  width: 54px;
-  height: 44px;
-}
-
-.trajectory-item img.trajectory-logo-kaust {
-  width: 60px;
-  height: 40px;
-}
-
-.trajectory-copy h3 {
-  margin-bottom: 0.16rem;
-  font-size: 0.96rem;
-}
-
-.trajectory-copy p {
-  margin: 0;
+.section-note {
+  margin: -0.7rem 0 0.9rem;
   color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.news-more summary {
+  margin-top: 0.8rem;
+  color: var(--accent-strong);
   font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.news-more .news-list {
+  margin-top: 0.8rem;
 }
 
 .news-list {
@@ -400,15 +325,6 @@ h2[id] {
 .compact-list li {
   margin-bottom: 0.35rem;
   color: var(--muted);
-}
-
-.awards-list {
-  columns: 2;
-  column-gap: 2.5rem;
-}
-
-.awards-list li {
-  break-inside: avoid;
 }
 
 .site-footnote {
@@ -475,37 +391,13 @@ blockquote {
     padding: 1.8rem 0;
   }
 
-  .pillar-grid {
-    grid-template-columns: 1fr;
+  .exp-list li {
+    grid-template-columns: 76px 44px minmax(0, 1fr);
+    gap: 0.65rem;
   }
 
-  .trajectory-item {
-    grid-template-columns: 68px 16px 86px minmax(0, 1fr);
-    gap: 0.45rem;
-  }
-
-  .trajectory-item img {
-    width: 40px;
-    height: 34px;
-  }
-
-  .trajectory-item img.trajectory-logo-wide {
-    width: 86px;
-    height: 38px;
-  }
-
-  .trajectory-item img.trajectory-logo-ucsd {
-    width: 46px;
-    height: 40px;
-  }
-
-  .trajectory-item img.trajectory-logo-kaust {
-    width: 50px;
-    height: 36px;
-  }
-
-  .trajectory-year {
-    font-size: 0.66rem;
+  .exp-list img {
+    width: 44px;
   }
 
   .news-list li {
@@ -516,10 +408,6 @@ blockquote {
   .service-block {
     grid-template-columns: 1fr;
     gap: 0.45rem;
-  }
-
-  .awards-list {
-    columns: 1;
   }
 }
 

@@ -1,159 +1,101 @@
-.badge {
-  display: inline-flex;
-  align-items: center;
-  min-height: 1.45rem;
-  padding: 0.2rem 0.42rem;
-  border-radius: 3px;
-  background: var(--accent-strong);
-  color: #ffffff !important;
-  font-size: 0.62rem;
-  font-weight: 700;
-  line-height: 1;
-  text-transform: uppercase;
-}
-
-.badge.badge-keep-case {
-  text-transform: none;
-}
-
-.publications {
-  margin-top: 0.2rem;
-}
-
-.publications ol.bibliography {
+.pub-list,
+.pub-compact {
   margin: 0;
   padding: 0;
   list-style: none;
-  border-bottom: 1px solid var(--edge);
-}
-
-.publications ol.bibliography br {
-  display: none;
-}
-
-.publications ol.bibliography li {
-  margin: 0;
-  border-top: 1px solid var(--edge);
 }
 
 .pub-row {
   display: grid;
-  grid-template-columns: 220px minmax(0, 1fr);
-  gap: 1.25rem;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 1.5rem;
   align-items: start;
-  padding: 1.15rem 0;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--edge);
 }
 
-.publications ol.bibliography li.pub-highlight .pub-row {
-  margin: 0.5rem 0;
-  padding: 1.1rem;
-  border-left: 3px solid var(--accent);
-  background: var(--surface);
-}
-
-.publications ol.bibliography li .abbr {
-  position: relative;
-}
-
-.publications ol.bibliography li .abbr abbr {
-  position: absolute;
-  top: 0.45rem;
-  left: 0.45rem;
-  z-index: 2;
-}
-
-.publications ol.bibliography li .teaser {
+.pub-thumb img {
   display: block;
   width: 100%;
-  height: 138px;
-  object-fit: cover;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
   border: 1px solid var(--edge);
   border-radius: 3px;
+  background: #ffffff;
 }
 
-.publications ol.bibliography li .title {
+.pub-title {
   margin: 0;
   font-size: 1rem;
   font-weight: 650;
   line-height: 1.4;
 }
 
-.publications ol.bibliography li .title a {
+.pub-title a {
   color: var(--text);
 }
 
-.publications ol.bibliography li .title a:hover {
+.pub-title a:hover {
   color: var(--accent-strong);
 }
 
-.publications ol.bibliography li .author,
-.publications ol.bibliography li .periodical {
-  margin-top: 0.3rem;
+.pub-authors {
+  margin: 0.25rem 0 0;
   color: var(--muted);
   font-size: 0.86rem;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
-.publications ol.bibliography li .periodical {
-  margin-top: 0.18rem;
-  font-style: normal;
+.pub-summary {
+  margin: 0.5rem 0 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
 }
 
-.publications ol.bibliography li .links {
+.pub-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0;
-  margin-top: 0.45rem;
+  gap: 0.15rem 0.9rem;
+  margin: 0.45rem 0 0;
+  font-size: 0.84rem;
 }
 
-.publications ol.bibliography li .links a.btn {
-  display: inline-flex;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  color: var(--accent-strong);
-  font-size: 0.7rem;
-  font-weight: 600;
-  line-height: 1.3;
-  text-transform: lowercase;
-}
-
-.publications ol.bibliography li .links a.btn + a.btn::before {
-  content: "/";
-  margin: 0 0.42rem;
-  color: var(--muted);
-  font-weight: 400;
-}
-
-.publications ol.bibliography li .links a.btn:hover {
+.pub-venue {
   color: var(--warm);
+  font-weight: 600;
 }
 
-.publications ol.bibliography li .links strong i {
-  margin-left: 0.55rem;
-  color: var(--warm) !important;
-  font-size: 0.7rem;
-  font-style: normal;
+.pub-year {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 1rem;
+  padding: 1.1rem 0 0.2rem;
+  border-top: 1px solid var(--edge);
+}
+
+.pub-year h3 {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.pub-compact li {
+  margin-bottom: 1rem;
+}
+
+.pub-compact .pub-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.pub-compact .pub-links {
+  margin-top: 0.2rem;
 }
 
 @media screen and (max-width: 680px) {
-  .pub-row {
+  .pub-row,
+  .pub-year {
     grid-template-columns: 1fr;
     gap: 0.75rem;
-    padding: 1rem 0;
-  }
-
-  .publications ol.bibliography li.pub-highlight .pub-row {
-    margin: 0.35rem 0;
-    padding: 0.8rem;
-  }
-
-  .publications ol.bibliography li .teaser {
-    height: 190px;
-  }
-
-  .publications ol.bibliography li .author,
-  .publications ol.bibliography li .periodical {
-    font-size: 0.84rem;
   }
 }
