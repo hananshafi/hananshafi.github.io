@@ -1,16 +1,28 @@
-# One entry per paper, newest first. The homepage builds both lists from this file.
-#   selected: true   also shows the paper under "Selected Publications";
-#                    give it an image and a one-sentence summary as well.
-#   links            shown in the order written here.
+# One entry per paper, newest first. The homepage builds its list from this file.
+#   image     a 720x480 figure in assets/img/thumbs.
+#   video     optional short silent clip (480x320 mp4) shown in place of the image.
+#   highlight true gives the paper a tinted background.
+#   summary   one plain sentence.
+#   links     shown in the order written here; leave out the url for plain text
+#             such as "PDF coming soon".
+
+- title: "ReLayer: Repairing Implausible Object Motion in Generated Videos with Agent-Guided Object Re-Layering"
+  url: https://relayer-video.github.io/
+  authors: "Yen-Ru Chen, Mohana Kannan Ravikumar, Lulu Shao, Seemandhar Jain, <strong>Hanan Gani</strong>, Manmohan Chandraker"
+  venue: Under review
+  image: assets/img/thumbs/relayer.jpg
+  image_alt: "Top: generated video in which a ball passes through the wall of a cup. Bottom: the repaired video, where the ball stays in the cup"
+  summary: "Fixes physically implausible motion in a generated video by splitting it into layers, correcting how the object moves, and putting it back together."
+  links:
+    - { name: Project page, url: "https://relayer-video.github.io/" }
+    - { name: PDF coming soon }
 
 - title: "Mental-Models for Multi-Agent Systems"
   url: https://arxiv.org/abs/2610.12453
   authors: "<strong>Hanan Gani</strong>, Lulu Shao, Manmohan Chandraker"
   venue: NeurIPS 2026
-  year: 2026
-  selected: true
   image: assets/img/thumbs/mental_models.jpg
-  image_alt: "Diagram of a latent mental-state space with first- and second-order beliefs feeding a reward model"
+  image_alt: "A latent mental space in which a first-order model of the partner's beliefs and intents leads to a second-order one"
   summary: "Agents that learn an explicit model of what their partner believes and intends, and use it to choose better actions."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2610.12453" }
@@ -21,10 +33,9 @@
   url: https://arxiv.org/abs/2607.06018
   authors: "<strong>Hanan Gani</strong>, Tejal Kulkarni, Madhoolika Chodavarapu, Nicklas Hansen, Manmohan Chandraker"
   venue: ECCV 2026
-  year: 2026
-  selected: true
   image: assets/img/thumbs/robotales.jpg
-  image_alt: "Diagram of a planner guiding a video generator, with a critic scoring the simulated frames and a policy producing robot actions"
+  video: assets/img/thumbs/robotales.mp4
+  image_alt: "A robot arm taking a mug from a coffee machine"
   summary: "Keeps a video model's imagined futures on task, using an LLM planner and a VLM critic, and trains robot policies on them."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2607.06018" }
@@ -35,7 +46,10 @@
   url: https://arxiv.org/abs/2506.05336
   authors: "Ghazi Shazan Ahmad*, Ahmed Heakl*, <strong>Hanan Gani</strong>, Abdelrahman Shaker, Zhiqiang Shen, Ranjay Krishna, Fahad Shahbaz Khan, Salman Khan"
   venue: ACL Findings 2026
-  year: 2026
+  image: assets/img/thumbs/videomolmo.jpg
+  video: assets/img/thumbs/videomolmo.mp4
+  image_alt: "VideoMolmo tracking a foal through a video"
+  summary: "Points to and segments the objects you describe in a video, and keeps track of them from frame to frame."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2506.05336" }
     - { name: Project page, url: "https://mbzuai-oryx.github.io/VideoMolmo/" }
@@ -45,7 +59,9 @@
   url: https://arxiv.org/abs/2607.05637
   authors: "<strong>Hanan Gani</strong>, Guy Pulik, Daniel Rosenfeld, Duncan Watson-Parris, Salman Khan"
   venue: ML4RS Workshop, ICLR 2026
-  year: 2026
+  image: assets/img/thumbs/cloud.jpg
+  image_alt: "Satellite cloud images: low resolution, recovered and high resolution"
+  summary: "A two-stage diffusion model that sharpens satellite images of clouds by a factor of four, in support of cloud-seeding research."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2607.05637" }
     - { name: OpenReview, url: "https://openreview.net/forum?id=Xz7in1KpXr" }
@@ -55,7 +71,9 @@
   url: https://arxiv.org/abs/2505.24876
   authors: "Tajamul Ashraf*, Amal Saqib*, <strong>Hanan Gani</strong>, Muhra AlMahri, Yuhao Li, Noor Ahsan, Umair Nawaz, Jean Lahoud, Hisham Cholakkal, Mubarak Shah, Philip Torr, Fahad Shahbaz Khan, Rao Muhammad Anwer, Salman Khan"
   venue: ICLR 2026
-  year: 2026
+  image: assets/img/thumbs/agentx.jpg
+  image_alt: "Examples of the images Agent-X asks about: kitchens, charts and plots"
+  summary: "A benchmark of 828 real-world visual tasks that scores how well agents reason and use tools at every step."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2505.24876" }
     - { name: Dataset, url: "https://huggingface.co/datasets/Tajamul21/Agent-X" }
@@ -65,8 +83,6 @@
   url: https://arxiv.org/abs/2503.23219
   authors: "Sanjoy Chowdhury*, <strong>Hanan Gani*</strong>, Nishit Anand, Sayan Nag, Ruohan Gao, Mohamed Elhoseiny, Salman Khan, Dinesh Manocha"
   venue: ICCV 2025
-  year: 2025
-  selected: true
   image: assets/img/thumbs/aurelia.jpg
   image_alt: "Example where step-by-step reasoning from Aurelia corrects an audio-visual model's answer"
   summary: "Gives audio-visual LLMs step-by-step reasoning at test time, with no extra training, and adds a 4,500-question benchmark to measure it."
@@ -78,8 +94,6 @@
   url: https://arxiv.org/abs/2411.04923
   authors: "Shehan Munasinghe*, <strong>Hanan Gani*</strong>, Wenqi Zhu, Jiale Cao, Eric Xing, Fahad Khan, Salman Khan"
   venue: CVPR 2025
-  year: 2025
-  selected: true
   image: assets/img/thumbs/videoglamm.jpg
   image_alt: "Video frames with a man, bike and road segmented to match a generated caption"
   summary: "A multimodal model that talks about a video while segmenting the objects it mentions, pixel by pixel."
@@ -92,7 +106,10 @@
   url: https://arxiv.org/abs/2406.10326
   authors: "<strong>Hanan Gani*</strong>, Rohit Bhardwaj*, Muzammal Naseer, Fahad Khan, Salman Khan"
   venue: NAACL Findings 2025
-  year: 2025
+  image: assets/img/thumbs/vane_bench.jpg
+  video: assets/img/thumbs/vane_bench.mp4
+  image_alt: "Generated video of a dancing kangaroo with its visual glitches boxed"
+  summary: "Tests whether video-language models can spot anomalies, from subtle glitches in generated videos to real-world crime footage."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2406.10326" }
     - { name: Project page, url: "https://hananshafi.github.io/vane-benchmark/" }
@@ -102,7 +119,9 @@
   url: https://arxiv.org/abs/2407.15913
   authors: "Raza Imam, <strong>Hanan Gani</strong>, Muhammad Huzaifa, Karthik Nandakumar"
   venue: WACV 2025
-  year: 2025
+  image: assets/img/thumbs/ttl.jpg
+  image_alt: "Feature clusters before and after: mixed together with PromptAlign, clearly separated with TTL"
+  summary: "Adapts a vision-language model at test time by updating small low-rank weights instead of tuning prompts."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2407.15913" }
     - { name: Code, url: "https://github.com/Razaimam45/TTL-Test-Time-Low-Rank-Adaptation" }
@@ -111,7 +130,9 @@
   url: https://arxiv.org/abs/2410.01407
   authors: "Umair Nawaz, Muhammad Awais, <strong>Hanan Gani</strong>, Muzammal Naseer, Fahad Khan, Salman Khan, Rao Muhammad Anwer"
   venue: COLING 2025
-  year: 2025
+  image: assets/img/thumbs/agriclip.jpg
+  image_alt: "Crops, fish and livestock photos from the ALive dataset"
+  summary: "A vision-language model for agriculture and livestock, trained on a new dataset built for the domain."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2410.01407" }
     - { name: Code, url: "https://github.com/umair1221/AgriCLIP/tree/main" }
@@ -120,7 +141,9 @@
   url: https://arxiv.org/abs/2402.17725
   authors: "<strong>Hanan Gani</strong>, Muzammal Naseer, Fahad Khan, Salman Khan"
   venue: MICCAI 2024
-  year: 2024
+  image: assets/img/thumbs/medcontext.jpg
+  image_alt: "Heart segmentations: ground truth, baseline and baseline with MedContext"
+  summary: "Adds a self-supervised context task to 3D medical segmentation training, with no separate pretraining stage."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2402.17725" }
     - { name: Code, url: "https://github.com/hananshafi/medcontext" }
@@ -129,7 +152,9 @@
   url: https://arxiv.org/abs/2402.08070
   authors: "<strong>Hanan Gani</strong>, Nada Saadi, Noor Hussein, Karthik Nandakumar"
   venue: ICIP 2024
-  year: 2024
+  image: assets/img/thumbs/mtl_vit.jpg
+  image_alt: "Vision transformer with several task tokens"
+  summary: "Trains one vision transformer on many attributes at once and studies how well it withstands adversarial attacks."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2402.08070" }
     - { name: Code, url: "https://github.com/hananshafi/MTL-ViT" }
@@ -138,10 +163,8 @@
   url: https://arxiv.org/abs/2310.10640
   authors: "<strong>Hanan Gani</strong>, Shariq Farooq Bhat, Muzammal Naseer, Salman Khan, Peter Wonka"
   venue: ICLR 2024
-  year: 2024
-  selected: true
   image: assets/img/thumbs/llm_blueprint.jpg
-  image_alt: "Layout-to-image generation followed by iterative refinement of a living-room scene with a cat and a dog"
+  image_alt: "Scenes generated by LLM Blueprint from long text prompts"
   summary: "Uses an LLM to turn a long prompt into a scene layout, then refines the image object by object to better match the text."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2310.10640" }
@@ -154,8 +177,6 @@
   url: https://arxiv.org/abs/2311.01459
   authors: "Jameel Hassan*, <strong>Hanan Gani*</strong>, Noor Hussein, Uzair Khattak, Muzammal Naseer, Fahad Khan, Salman Khan"
   venue: NeurIPS 2023
-  year: 2023
-  selected: true
   image: assets/img/thumbs/promptalign.jpg
   image_alt: "Diagram of PromptAlign shifting test-sample statistics towards the source distribution"
   summary: "Adapts a vision-language model to a new domain from a single test image by aligning its feature statistics with the source data."
@@ -170,19 +191,18 @@
   url: https://arxiv.org/abs/2210.07240
   authors: "<strong>Hanan Gani</strong>, Muzammal Naseer, Mohammad Yaqub"
   venue: BMVC 2022
-  year: 2022
+  image: assets/img/thumbs/small_vit.jpg
+  image_alt: "Self-supervised then supervised training of a small-data vision transformer"
+  summary: "Shows that vision transformers can be trained from scratch on small datasets by first learning from the data without labels."
   links:
     - { name: PDF, url: "https://arxiv.org/pdf/2210.07240" }
     - { name: Code, url: "https://github.com/hananshafi/vits-for-small-scale-datasets" }
 
-- title: "A Supervised Learning Methodology for Real-Time Disguised Face Recognition in the Wild"
-  url: https://arxiv.org/abs/1809.02875
-  title_2: "Disguised Facial Recognition Using Neural Networks"
-  url_2: https://ieeexplore.ieee.org/abstract/document/8600440
-  authors: "Saumya Kumaar, Abhinandan Dogra, Abrar Majeedi, <strong>Hanan Gani</strong>, Ravi M. Vishwanath, S N Omkar"
-  venue: ICRCV 2018 and ICSIP 2018
-  year: 2018
+- title: "System and Method of Training Vision Transformer on Small-Scale Datasets"
+  url: https://patents.google.com/patent/US12417620B2/en
+  authors: "<strong>Hanan Gani</strong>, Muzammal Naseer, Mohammad Yaqub"
+  venue: US Patent 12,417,620 B2, 2025
+  image: assets/img/thumbs/patent.jpg
+  image_alt: "Patent drawing of the training method"
   links:
-    - { name: ICRCV paper, url: "https://arxiv.org/pdf/1809.02875" }
-    - { name: ICSIP paper, url: "https://ieeexplore.ieee.org/abstract/document/8600440" }
-    - { name: Code, url: "https://github.com/hananshafi/disguised-facial-recog" }
+    - { name: Patent, url: "https://patents.google.com/patent/US12417620B2/en" }

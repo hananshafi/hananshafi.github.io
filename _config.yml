@@ -22,9 +22,6 @@ avatar: ./assets/img/thumbs/headshot.jpg
 favicon: ./assets/img/ucsd_logo.png
 favicon_dark: ./assets/img/favicon-dark.png
 
-# Footnote
-enable_footnote: true
-
 # Google Analytics ID
 # google_analytics: UA-111540567-4
 

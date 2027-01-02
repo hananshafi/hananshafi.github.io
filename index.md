@@ -2,30 +2,31 @@
 layout: homepage
 ---
 
-<section id="about" class="section-card hero-card">
-  <p>
-    I study how AI agents can model the world and the other agents in it, and use those models to plan and collaborate.
-    I am a PhD student and Powell Fellow in Computer Science at UC San Diego, advised by
-    <a href="https://cseweb.ucsd.edu/~mkchandraker/">Prof. Manmohan Chandraker</a>.
-    In 2026 I was a research scientist intern on the world modeling team at FAIR, Meta.
-  </p>
-  <p>
-    My recent work gives agents <a href="https://arxiv.org/abs/2610.12453">mental models of their partners</a> and trains
-    <a href="https://arxiv.org/abs/2607.06018">robot policies on simulated futures</a>. Before that I worked on multimodal
-    models that <a href="https://arxiv.org/abs/2411.04923">ground language in video</a> and on
-    <a href="https://arxiv.org/abs/2310.10640">image generation from long prompts</a>.
-  </p>
-  <p>
-    I completed my Master's in Machine Learning at MBZUAI in the <a href="https://www.ival-mbzuai.com/">IVAL lab</a>, advised by
-    <a href="https://salman-h-khan.github.io/">Prof. Salman Khan</a> and
-    <a href="https://sites.google.com/view/fahadkhans/home">Prof. Fahad Khan</a> and mentored by
-    <a href="https://muzammal-naseer.com/">Dr. Muzammal Naseer</a>, and stayed on as a research associate.
-    I was also a visiting student with <a href="https://peterwonka.net/">Prof. Peter Wonka</a> at KAUST.
-  </p>
+<section id="research" class="section-card">
+  <h2 class="section-heading">Research Focus</h2>
+  <div class="pillar-grid">
+    <article class="pillar-item">
+      <h3>Intelligent Agentic Systems</h3>
+      <p>Building multimodal agents that plan, reason, and act robustly in open-ended tasks.</p>
+    </article>
+    <article class="pillar-item">
+      <h3>World and Mental Models</h3>
+      <p>Learning predictive internal models for simulation, decision support, and long-horizon behavior.</p>
+    </article>
+    <article class="pillar-item">
+      <h3>Spatial Reasoning</h3>
+      <p>Developing representations and inference mechanisms for geometry-aware visual understanding.</p>
+    </article>
+    <article class="pillar-item">
+      <h3>Embodied AI</h3>
+      <p>Designing grounded intelligence for perception, control, and interaction in physical environments.</p>
+    </article>
+  </div>
 </section>
 
 <section id="news" class="section-card">
   <h2 class="section-heading">News</h2>
+  <div>
   <ul class="news-list">
     <li>
       <span class="news-date">Sep 2026</span>
@@ -53,7 +54,7 @@ layout: homepage
     </li>
   </ul>
   <details class="news-more">
-    <summary>Older news</summary>
+    <summary>View older news</summary>
     <ul class="news-list">
     <li>
       <span class="news-date">Sep 2025</span>
@@ -85,23 +86,77 @@ layout: homepage
     </li>
     </ul>
   </details>
+  </div>
 </section>
 
 {% include_relative _includes/publications.md %}
 
 <section id="experience" class="section-card">
   <h2 class="section-heading">Experience and Education</h2>
-  <ul class="exp-list">
-      <li><span class="exp-year">2026</span><img src="assets/img/meta_logo.svg" alt="" loading="lazy"><span><strong>FAIR, Meta</strong>, Research Scientist Intern</span></li>
-      <li><span class="exp-year">2025 to present</span><img src="assets/img/ucsd_logo.png" alt="" loading="lazy"><span><strong>UC San Diego</strong>, PhD in Computer Science</span></li>
-      <li><span class="exp-year">2024 to 2025</span><img src="assets/img/thumbs/mbzuai.png" alt="" loading="lazy"><span><strong>MBZUAI</strong>, Research Associate II</span></li>
-      <li><span class="exp-year">2023</span><img src="assets/img/kaust_logo.png" alt="" loading="lazy"><span><strong>KAUST</strong>, Visiting Student</span></li>
-      <li><span class="exp-year">2022 to 2024</span><img src="assets/img/thumbs/mbzuai.png" alt="" loading="lazy"><span><strong>MBZUAI</strong>, MS in Machine Learning</span></li>
-      <li><span class="exp-year">2018 to 2021</span><img src="assets/img/Samsung_Logo.png" alt="" loading="lazy"><span><strong>Samsung-Harman</strong>, Machine Learning Engineer</span></li>
-      <li><span class="exp-year">2014 to 2018</span><img src="assets/img/nit_logo.png" alt="" loading="lazy"><span><strong>NIT Srinagar</strong>, Bachelor's in ECE, Minor in CS</span></li>
-  </ul>
+  <ol class="timeline">
+    <li class="timeline-item">
+      <span class="timeline-logo"><img src="assets/img/meta_logo.svg" alt="Meta logo" loading="lazy"></span>
+      <div>
+        <h3>Meta</h3>
+        <p>Research Scientist Intern, FAIR</p>
+        <p class="timeline-detail">World modeling team, with <a href="https://koustuvsinha.com/">Koustuv Sinha</a> and <a href="https://web.stanford.edu/~bohg/">Jeannette Bohg</a></p>
+      </div>
+      <span class="timeline-year">2026</span>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-logo timeline-logo-tall"><img src="assets/img/thumbs/ucsd.png" alt="UC San Diego logo" loading="lazy"></span>
+      <div>
+        <h3>University of California, San Diego</h3>
+        <p>PhD in Computer Science</p>
+        <p class="timeline-detail">Advised by <a href="https://cseweb.ucsd.edu/~mkchandraker/">Manmohan Chandraker</a></p>
+      </div>
+      <span class="timeline-year">2025 to Present</span>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-logo"><img src="assets/img/thumbs/mbzuai.png" alt="MBZUAI logo" loading="lazy"></span>
+      <div>
+        <h3>MBZUAI</h3>
+        <p>Research Associate II</p>
+        <p class="timeline-detail">Video grounding and evaluation, with <a href="https://salman-h-khan.github.io/">Salman Khan</a></p>
+      </div>
+      <span class="timeline-year">2024 to 2025</span>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-logo"><img src="assets/img/kaust_logo.png" alt="KAUST logo" loading="lazy"></span>
+      <div>
+        <h3>KAUST</h3>
+        <p>Visiting Student</p>
+        <p class="timeline-detail">Image generation from long prompts, with <a href="https://peterwonka.net/">Peter Wonka</a></p>
+      </div>
+      <span class="timeline-year">2023</span>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-logo"><img src="assets/img/thumbs/mbzuai.png" alt="MBZUAI logo" loading="lazy"></span>
+      <div>
+        <h3>MBZUAI</h3>
+        <p>MS in Machine Learning</p>
+        <p class="timeline-detail">Advised by <a href="https://salman-h-khan.github.io/">Salman Khan</a> and <a href="https://sites.google.com/view/fahadkhans/home">Fahad Khan</a></p>
+      </div>
+      <span class="timeline-year">2022 to 2024</span>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-logo"><img src="assets/img/Samsung_Logo.png" alt="Samsung logo" loading="lazy"></span>
+      <div>
+        <h3>Samsung-Harman</h3>
+        <p>Machine Learning Engineer</p>
+      </div>
+      <span class="timeline-year">2018 to 2021</span>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-logo"><img src="assets/img/nit_logo.png" alt="NIT Srinagar logo" loading="lazy"></span>
+      <div>
+        <h3>NIT Srinagar</h3>
+        <p>Bachelor's in ECE, Minor in CS</p>
+        <p class="timeline-detail">Thesis on channel estimation in cognitive radio using machine learning</p>
+      </div>
+      <span class="timeline-year">2014 to 2018</span>
+    </li>
+  </ol>
 </section>
 
-<section id="service" class="section-card">
 {% include_relative _includes/services.md %}
-</section>

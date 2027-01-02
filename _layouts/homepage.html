@@ -23,86 +23,56 @@
     <link rel="icon" media="(prefers-color-scheme: light)" href="{{ site.favicon | replace: './', '/' }}" type="image/png">
     <script src="{{ '/assets/js/favicon-switcher.js' | relative_url }}?v={{ asset_version }}" type="application/javascript"></script>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css" integrity="sha256-+N4/V/SbAFiW1MPBCXnfnP9QSN3+Keu+NlB+0ev/YKQ=" crossorigin="anonymous">
 
+    <link rel="preload" href="{{ '/assets/fonts/source-sans-3.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ asset_version }}">
     <link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}?v={{ asset_version }}">
   </head>
 
   <body>
-    <div class="site-shell">
-      <header class="profile-panel">
-        {% if site.avatar %}
-        <a class="image avatar" href="#about"><img src="{{ site.avatar }}" alt="{{ site.title }} profile photo"></a>
-        {% endif %}
-
-        <div class="profile-copy">
-          <h1>{{ site.title }}</h1>
-
-          {% if site.position %}
-          <p class="profile-role">{{ site.position }}</p>
-          {% endif %}
-
-          {% if site.affiliation %}
-          <p class="profile-affiliation"><a href="{{ site.affiliation_link | default: '#' }}" rel="noopener">{{ site.affiliation }}</a></p>
-          {% endif %}
-
-          {% if site.email %}
-          <p class="profile-email"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-          {% endif %}
-
-          <div class="profile-links">
-            <div class="profile-actions">
-              {% if site.cv_link %}
-              <a class="action-chip" href="{{ site.cv_link }}" target="_blank" rel="noopener">
-                <i class="fas fa-file-alt" aria-hidden="true"></i>
-                <span>CV</span>
-              </a>
-              {% endif %}
-              {% if site.google_scholar %}
-              <a class="action-chip" href="{{ site.google_scholar }}" target="_blank" rel="noopener">
-                <i class="ai ai-google-scholar" aria-hidden="true"></i>
-                <span>Scholar</span>
-              </a>
-              {% endif %}
-            </div>
-
-            <div class="social-icons" aria-label="Social links">
-              {% if site.github_link %}
-              <a href="{{ site.github_link }}" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
-                <i class="fab fa-github" aria-hidden="true"></i>
-              </a>
-              {% endif %}
-
-              {% if site.linkedin %}
-              <a href="{{ site.linkedin }}" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
-                <i class="fab fa-linkedin" aria-hidden="true"></i>
-              </a>
-              {% endif %}
-
-              {% if site.twitter %}
-              <a href="{{ site.twitter }}" target="_blank" rel="noopener" title="Twitter" aria-label="Twitter">
-                <i class="fab fa-twitter" aria-hidden="true"></i>
-              </a>
-              {% endif %}
-            </div>
-          </div>
+    <nav class="site-nav" aria-label="Sections">
+      <div class="site-shell">
+        <a class="site-name" href="#about">{{ site.title }}</a>
+        <div class="site-links">
+          <a href="#news">News</a>
+          <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
+          <a href="#talks">Talks</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#awards">Awards</a>
         </div>
-      </header>
+      </div>
+    </nav>
 
+    <header class="hero site-shell" id="about">
+      <div class="profile-copy">
+        <h1>{{ site.title }}</h1>
+        <p class="profile-role">{{ site.position }}, <a href="{{ site.affiliation_link }}">{{ site.affiliation }}</a></p>
+        {% include about.html %}
+        <p class="profile-links">
+          <a href="mailto:{{ site.email }}">Email</a>
+          <a href="{{ site.cv_link }}">CV</a>
+          <a href="{{ site.google_scholar }}">Google Scholar</a>
+          <a href="{{ site.github_link }}">GitHub</a>
+          <a href="{{ site.linkedin }}">LinkedIn</a>
+          <a href="{{ site.twitter }}">Twitter</a>
+        </p>
+      </div>
+      <img class="avatar" src="{{ site.avatar }}" alt="{{ site.title }}" width="444" height="444">
+    </header>
+
+    <div class="site-shell">
       <main class="content-panel">
         {{ content }}
-
-        {% if site.enable_footnote %}
-        <p class="site-footnote">
-          Powered by Jekyll and
-          <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a>.
-        </p>
-        {% endif %}
       </main>
     </div>
 
+    <script>
+      // Show still images instead of looping clips to people who prefer less motion.
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll('.pub-thumb video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.load(); });
+      }
+    </script>
     <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
     {% if site.google_analytics %}
     <script>
